@@ -57,6 +57,8 @@ npm run dev
 
 The app opens in a desktop window. No environment variables or account setup required.
 
+If `npm run dev` ever fails with `Error: Electron uninstall`, run `npm run doctor:electron` once to repair the local Electron binary.
+
 **Optional integrations** (copy `.env.example` to `.env` and fill in credentials):
 - Notion capture — requires a Notion OAuth app (`VITE_NOTION_CLIENT_ID` + `NOTION_CLIENT_SECRET`)
 - Google Sheets capture — requires a Google OAuth client (`VITE_GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET`)

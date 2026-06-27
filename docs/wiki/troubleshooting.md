@@ -46,6 +46,11 @@
 
 ## General
 
+### `npm run dev` fails with `Error: Electron uninstall`
+- Frameup now auto-checks the Electron binary during install and before the dev server starts.
+- If the error still appears, run `npm run doctor:electron` to repair the local Electron download.
+- If repair fails, delete `node_modules/electron` (or the whole `node_modules` folder) and run `npm install` again.
+
 ### How do I update Frameup?
 Go to **Settings** and click **Check for updates**. The app will download and install updates automatically.
 
